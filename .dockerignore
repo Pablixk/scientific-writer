@@ -1,0 +1,13 @@
+.git
+.idea
+.venv
+.cache
+.pytest_cache
+__pycache__
+*.py[cod]
+*.egg-info
+.env
+tests
+paper.md
+paper.report.md
+scientific_writer_dialogue.md
